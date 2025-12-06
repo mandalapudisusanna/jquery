@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+    <title>fadeTo</title>
+    <meta charset="UTF-8">
+    <meta name="viewport",content="width=device-width,initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+            $("button").click(function(){
+                $("#div 1").fadeTO("slow",0.3);
+                $("#div 2").fadeTO("slow",0.4);
+                $("#div 3").fadeTO("slow",0.5);
+            });
+        });
+    </script>
+    </head>
+    <body>
+        <p> See the fadeTo() mtehod example with different parameters.</p>
+        <button>Click to fade boxes</button><br><br>
+        <div id="div1" style="width:80px;height:80px;backgorund-color:red;"></div><br>
+        <div id="div2" style="width:80px;height:80px;backgorund-color:green;"></div><br>
+        <div id="div3" style="width:80px;height:80px;backgorund-color:blue;"></div><br>
+    </body>
+    </html>

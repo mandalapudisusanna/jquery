@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <title>animate</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script>
+        $(document).ready(function(){
+
+            // Start button
+            $("#startBtn").click(function(){
+                $("div").animate({left:"450px"});
+            });
+
+            // Back button
+            $("#backBtn").click(function(){
+                $("div").animate({left:"0px"});
+            });
+
+            // Stop button
+            $("#stopBtn").click(function(){
+                $("div").stop();
+            });
+        });
+    </script>
+</head>
+<body>
+    <button id="startBtn">Start Animation</button>
+    <button id="backBtn">Back</button>
+    <button id="stopBtn">Stop</button>
+
+    <p>A Simple animation example:</p>
+    <div style="background:#98bf21;height:100px;width:100px;position:absolute;left:0px;"></div>
+</body>
+</html>
